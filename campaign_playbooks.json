@@ -1,0 +1,72 @@
+{
+  "Future Strategist Pathway": {
+    "objective": "Build a national student pipeline into the strategy profession.",
+    "offer": "student webinar + career pathway + community invitation",
+    "cta": "Register for the Future Strategist session",
+    "metric": "student registrations",
+    "best_for": [
+      "University students",
+      "MBA and postgraduate students",
+      "Academic and university partners"
+    ],
+    "why_next": "It creates the clearest future-member pipeline and is easy to pilot nationally through universities and LinkedIn."
+  },
+  "Strategy Signal Briefs": {
+    "objective": "Position IASP Australia as a visible voice on strategy, AI and governance.",
+    "offer": "short thought-leadership briefing series",
+    "cta": "Subscribe to Strategy Signal Briefs",
+    "metric": "qualified engagement",
+    "best_for": [
+      "Emerging strategy professionals",
+      "Consultants and managers",
+      "Executives and board members"
+    ],
+    "why_next": "It builds consistent visibility and gives IASP Australia a repeatable content asset."
+  },
+  "Member Value Pathway": {
+    "objective": "Convert engaged audiences into membership inquiries through clearer value pathways.",
+    "offer": "community + recognition + professional development + events",
+    "cta": "Explore IASP Australia membership",
+    "metric": "membership inquiries",
+    "best_for": [
+      "Emerging strategy professionals",
+      "Consultants and managers",
+      "MBA and postgraduate students"
+    ],
+    "why_next": "It directly connects awareness to member value and conversion."
+  },
+  "Certification Awareness Sprint": {
+    "objective": "Increase awareness of professional strategy capability and certification pathways.",
+    "offer": "certification briefing + capability map + Q&A",
+    "cta": "Attend a certification briefing",
+    "metric": "certification interest",
+    "best_for": [
+      "Emerging strategy professionals",
+      "Consultants and managers",
+      "MBA and postgraduate students"
+    ],
+    "why_next": "It positions professionalisation as a clear reason to engage beyond one event."
+  },
+  "University Partner Kit": {
+    "objective": "Build repeatable relationships with universities and business schools.",
+    "offer": "guest lecture + student competition + partner toolkit",
+    "cta": "Book a university partnership conversation",
+    "metric": "partnership conversations",
+    "best_for": [
+      "Academic and university partners",
+      "University students"
+    ],
+    "why_next": "It scales reach through institutions and can multiply student engagement."
+  },
+  "AI Strategy Roundtable": {
+    "objective": "Engage senior stakeholders around strategy, governance and AI-enabled transformation.",
+    "offer": "invitation-only roundtable + executive briefing",
+    "cta": "Join the executive roundtable",
+    "metric": "executive attendance",
+    "best_for": [
+      "Executives and board members",
+      "Consultants and managers"
+    ],
+    "why_next": "It strengthens senior-level visibility and thought leadership."
+  }
+}

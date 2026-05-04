@@ -1,0 +1,80 @@
+{
+  "University students": {
+    "job": "Find a clear pathway into strategy careers and professional networks.",
+    "value": "career clarity, mentoring, webinars, competitions, student community and exposure to strategy professionals",
+    "channels": [
+      "LinkedIn",
+      "University partner outreach",
+      "Webinar",
+      "Email"
+    ],
+    "journey": "Awareness \u2192 Webinar registration \u2192 Student community \u2192 Membership interest",
+    "risk": "The message may feel too senior or inaccessible if the pathway is not simple.",
+    "impact": "Builds future member pipeline and national student awareness."
+  },
+  "MBA and postgraduate students": {
+    "job": "Convert academic strategy learning into professional credibility and network access.",
+    "value": "industry networking, thought leadership, professional recognition and certification awareness",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Webinar",
+      "University partner outreach"
+    ],
+    "journey": "Thought leadership \u2192 Professional networking \u2192 Certification awareness \u2192 Membership interest",
+    "risk": "The message may sound generic if it does not connect study with professional practice.",
+    "impact": "Creates a bridge between business education and strategy professional identity."
+  },
+  "Emerging strategy professionals": {
+    "job": "Gain credibility, frameworks, mentoring and professional development signals.",
+    "value": "certification pathways, practical frameworks, mentoring, peer learning and professional recognition",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Webinar",
+      "Newsletter"
+    ],
+    "journey": "Practical insight \u2192 Event participation \u2192 Certification interest \u2192 Membership conversion",
+    "risk": "The campaign may inspire interest but fail to create a practical next step.",
+    "impact": "Converts early-career engagement into professional membership and capability development."
+  },
+  "Consultants and managers": {
+    "job": "Differentiate expertise and stay current in a competitive advisory market.",
+    "value": "recognition, methods, certification, strategic frameworks and professional network access",
+    "channels": [
+      "LinkedIn",
+      "Email",
+      "Executive briefing",
+      "Webinar"
+    ],
+    "journey": "Executive content \u2192 Specialist event \u2192 Certification briefing \u2192 Membership or partner inquiry",
+    "risk": "The campaign may lack credibility if it sounds promotional rather than evidence-based.",
+    "impact": "Strengthens IASP Australia\u2019s credibility with practitioners and advisory professionals."
+  },
+  "Executives and board members": {
+    "job": "Access high-quality strategic insight and peer-level governance discussion.",
+    "value": "thought leadership, executive roundtables, strategic expertise and policy-level influence",
+    "channels": [
+      "Direct invitation",
+      "Executive briefing",
+      "LinkedIn",
+      "Webinar"
+    ],
+    "journey": "Board-level insight \u2192 Roundtable \u2192 Relationship development \u2192 Partnership opportunity",
+    "risk": "The campaign may fail if it is too tactical, long or student-oriented.",
+    "impact": "Builds board-level visibility and strategic influence."
+  },
+  "Academic and university partners": {
+    "job": "Connect students with applied strategy practice and credible professional pathways.",
+    "value": "guest lectures, student competitions, research collaboration, partner visibility and professional pathways",
+    "channels": [
+      "Email",
+      "University partner outreach",
+      "LinkedIn",
+      "Joint event"
+    ],
+    "journey": "Partner outreach \u2192 Guest lecture/webinar \u2192 Student program \u2192 Institutional relationship",
+    "risk": "The partnership may stall if mutual value for the institution is unclear.",
+    "impact": "Creates scalable national student reach through institutional partnerships."
+  }
+}

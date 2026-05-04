@@ -1,0 +1,60 @@
+{
+  "product_name": "StrategicReach AI v2",
+  "positioning": "Board Strategy Command Centre for IASP Australia-style professional association marketing and member engagement.",
+  "core_flow": "Input \u2192 Hidden Expert Checks \u2192 Scenario Battle \u2192 Recommended Strategy \u2192 Human Approval Gate \u2192 Board Brief \u2192 Export",
+  "design_principles": [
+    "Start with a decision recommendation, not a table.",
+    "Use hidden expert-layer triangulation instead of many tabs.",
+    "Prioritise member value, professional development, relevance and conversion.",
+    "Use governance as a gate, not an afterthought.",
+    "Produce board-ready outputs, not only content drafts.",
+    "Treat metrics as decision evidence, not vanity reporting."
+  ],
+  "expert_layers": {
+    "Systems Intelligence": {
+      "purpose": "Checks the campaign as a system of audiences, channels, feedback loops, conversion bottlenecks and unintended consequences.",
+      "questions": [
+        "Where is the leverage point?",
+        "Does this create movement from awareness to action?",
+        "Could this improve one metric while weakening another?"
+      ]
+    },
+    "Marketing Strategy": {
+      "purpose": "Checks segmentation, positioning, message-market fit, channel fit, CTA clarity and campaign sequencing.",
+      "questions": [
+        "Is the target audience clear?",
+        "Is the offer compelling?",
+        "Is the CTA measurable?"
+      ]
+    },
+    "Association Growth": {
+      "purpose": "Checks professional association value logic: belonging, professional credibility, repeated value, member pipeline and partner relevance.",
+      "questions": [
+        "Does this create member value?",
+        "Does it support professional identity?",
+        "Can it become repeatable?"
+      ]
+    },
+    "Governance and Trust": {
+      "purpose": "Checks privacy, claims risk, human review, AI disclosure, tone, bias and publication readiness.",
+      "questions": [
+        "Is human approval confirmed?",
+        "Could there be unverified claims?",
+        "Is personal data protected?"
+      ]
+    }
+  },
+  "approval_gate": [
+    "Draft only",
+    "Human review required",
+    "Claims and privacy check",
+    "Approved for release"
+  ],
+  "governance_hard_stops": [
+    "External-facing output without human review",
+    "Personal/member-sensitive data uploaded without approval",
+    "Unverified claims about certification, accreditation, partnerships, membership benefits or events",
+    "Use of private member data in public AI tools",
+    "No accountable campaign owner"
+  ]
+}
