@@ -1,80 +1,117 @@
 {
   "University students": {
-    "job": "Find a clear pathway into strategy careers and professional networks.",
-    "value": "career clarity, mentoring, webinars, competitions, student community and exposure to strategy professionals",
+    "need": "clear entry pathway into strategy careers",
+    "value": "career clarity, mentoring, student community, webinars and professional exposure",
     "channels": [
       "LinkedIn",
       "University partner outreach",
       "Webinar",
       "Email"
     ],
-    "journey": "Awareness \u2192 Webinar registration \u2192 Student community \u2192 Membership interest",
-    "risk": "The message may feel too senior or inaccessible if the pathway is not simple.",
-    "impact": "Builds future member pipeline and national student awareness."
+    "journey": [
+      "Awareness",
+      "Registration",
+      "Participation",
+      "Community",
+      "Membership interest"
+    ],
+    "risk": "Messaging may feel too senior or abstract.",
+    "impact": "Creates the future member pipeline.",
+    "tone": "clear, encouraging and career-focused"
   },
   "MBA and postgraduate students": {
-    "job": "Convert academic strategy learning into professional credibility and network access.",
-    "value": "industry networking, thought leadership, professional recognition and certification awareness",
+    "need": "professional credibility beyond academic strategy learning",
+    "value": "industry networking, recognition, thought leadership and certification awareness",
     "channels": [
       "LinkedIn",
       "Email",
       "Webinar",
       "University partner outreach"
     ],
-    "journey": "Thought leadership \u2192 Professional networking \u2192 Certification awareness \u2192 Membership interest",
-    "risk": "The message may sound generic if it does not connect study with professional practice.",
-    "impact": "Creates a bridge between business education and strategy professional identity."
+    "journey": [
+      "Insight",
+      "Networking",
+      "Certification interest",
+      "Membership interest"
+    ],
+    "risk": "Messaging may sound generic if not linked to career advantage.",
+    "impact": "Bridges education and professional strategy identity.",
+    "tone": "professional and ambitious"
   },
   "Emerging strategy professionals": {
-    "job": "Gain credibility, frameworks, mentoring and professional development signals.",
-    "value": "certification pathways, practical frameworks, mentoring, peer learning and professional recognition",
+    "need": "frameworks, credibility and community",
+    "value": "certification pathways, practical frameworks, mentoring and peer learning",
     "channels": [
       "LinkedIn",
       "Email",
       "Webinar",
       "Newsletter"
     ],
-    "journey": "Practical insight \u2192 Event participation \u2192 Certification interest \u2192 Membership conversion",
-    "risk": "The campaign may inspire interest but fail to create a practical next step.",
-    "impact": "Converts early-career engagement into professional membership and capability development."
+    "journey": [
+      "Practical insight",
+      "Event participation",
+      "Certification interest",
+      "Membership conversion"
+    ],
+    "risk": "Campaign may inspire but not convert.",
+    "impact": "Builds a professional membership growth pathway.",
+    "tone": "confident and capability-focused"
   },
   "Consultants and managers": {
-    "job": "Differentiate expertise and stay current in a competitive advisory market.",
-    "value": "recognition, methods, certification, strategic frameworks and professional network access",
+    "need": "differentiation and continued professional relevance",
+    "value": "recognition, methods, certification and network access",
     "channels": [
       "LinkedIn",
       "Email",
       "Executive briefing",
       "Webinar"
     ],
-    "journey": "Executive content \u2192 Specialist event \u2192 Certification briefing \u2192 Membership or partner inquiry",
-    "risk": "The campaign may lack credibility if it sounds promotional rather than evidence-based.",
-    "impact": "Strengthens IASP Australia\u2019s credibility with practitioners and advisory professionals."
+    "journey": [
+      "Executive content",
+      "Specialist briefing",
+      "Certification interest",
+      "Membership or partnership inquiry"
+    ],
+    "risk": "Campaign may appear promotional without strong evidence.",
+    "impact": "Strengthens credibility with practitioners.",
+    "tone": "evidence-based and commercially relevant"
   },
   "Executives and board members": {
-    "job": "Access high-quality strategic insight and peer-level governance discussion.",
-    "value": "thought leadership, executive roundtables, strategic expertise and policy-level influence",
+    "need": "board-level insight and peer-level strategic discussion",
+    "value": "roundtables, strategic expertise, thought leadership and influence",
     "channels": [
       "Direct invitation",
       "Executive briefing",
       "LinkedIn",
       "Webinar"
     ],
-    "journey": "Board-level insight \u2192 Roundtable \u2192 Relationship development \u2192 Partnership opportunity",
-    "risk": "The campaign may fail if it is too tactical, long or student-oriented.",
-    "impact": "Builds board-level visibility and strategic influence."
+    "journey": [
+      "Board insight",
+      "Roundtable",
+      "Relationship",
+      "Partnership"
+    ],
+    "risk": "Campaign may fail if too tactical.",
+    "impact": "Builds senior-level visibility and influence.",
+    "tone": "senior, concise and strategic"
   },
   "Academic and university partners": {
-    "job": "Connect students with applied strategy practice and credible professional pathways.",
-    "value": "guest lectures, student competitions, research collaboration, partner visibility and professional pathways",
+    "need": "applied industry relevance and student professional pathways",
+    "value": "guest lectures, student competitions, research collaboration and partner visibility",
     "channels": [
       "Email",
       "University partner outreach",
       "LinkedIn",
       "Joint event"
     ],
-    "journey": "Partner outreach \u2192 Guest lecture/webinar \u2192 Student program \u2192 Institutional relationship",
-    "risk": "The partnership may stall if mutual value for the institution is unclear.",
-    "impact": "Creates scalable national student reach through institutional partnerships."
+    "journey": [
+      "Partner outreach",
+      "Guest lecture",
+      "Student program",
+      "Institutional relationship"
+    ],
+    "risk": "Partnership may stall if mutual value is unclear.",
+    "impact": "Scales reach through institutions.",
+    "tone": "collaborative and institutionally credible"
   }
 }

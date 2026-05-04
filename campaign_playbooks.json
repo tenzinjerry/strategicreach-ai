@@ -9,7 +9,7 @@
       "MBA and postgraduate students",
       "Academic and university partners"
     ],
-    "why_next": "It creates the clearest future-member pipeline and is easy to pilot nationally through universities and LinkedIn."
+    "innovation": "Creates a repeatable student-to-member pipeline."
   },
   "Strategy Signal Briefs": {
     "objective": "Position IASP Australia as a visible voice on strategy, AI and governance.",
@@ -21,7 +21,7 @@
       "Consultants and managers",
       "Executives and board members"
     ],
-    "why_next": "It builds consistent visibility and gives IASP Australia a repeatable content asset."
+    "innovation": "Builds a recurring thought-leadership asset."
   },
   "Member Value Pathway": {
     "objective": "Convert engaged audiences into membership inquiries through clearer value pathways.",
@@ -33,7 +33,7 @@
       "Consultants and managers",
       "MBA and postgraduate students"
     ],
-    "why_next": "It directly connects awareness to member value and conversion."
+    "innovation": "Turns generic membership promotion into a journey."
   },
   "Certification Awareness Sprint": {
     "objective": "Increase awareness of professional strategy capability and certification pathways.",
@@ -45,7 +45,7 @@
       "Consultants and managers",
       "MBA and postgraduate students"
     ],
-    "why_next": "It positions professionalisation as a clear reason to engage beyond one event."
+    "innovation": "Links professionalisation to capability growth."
   },
   "University Partner Kit": {
     "objective": "Build repeatable relationships with universities and business schools.",
@@ -56,7 +56,7 @@
       "Academic and university partners",
       "University students"
     ],
-    "why_next": "It scales reach through institutions and can multiply student engagement."
+    "innovation": "Scales engagement through institutional channels."
   },
   "AI Strategy Roundtable": {
     "objective": "Engage senior stakeholders around strategy, governance and AI-enabled transformation.",
@@ -67,6 +67,6 @@
       "Executives and board members",
       "Consultants and managers"
     ],
-    "why_next": "It strengthens senior-level visibility and thought leadership."
+    "innovation": "Creates board-level thought leadership and senior relevance."
   }
 }
