@@ -39,3 +39,13 @@ run_app.bat
 - External-facing output: checked
 - Human approval gate confirmed: checked
 - Upload: sample_operational_data.csv
+
+
+## UI polish update
+This version improves:
+- text contrast
+- full-length executive metric cards
+- simplified Scenario Battle table
+- board summary layout
+- landing page preview
+- clearer export section

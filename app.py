@@ -75,6 +75,119 @@ st.markdown("""
     border-radius: 12px;
     margin-bottom: 0.45rem;
 }
+
+.metric-card {
+    padding: 1rem 1.05rem;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 2px 8px rgba(15,23,42,0.08);
+    min-height: 118px;
+}
+.metric-card .label {
+    color: #475569;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02rem;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+}
+.metric-card .value {
+    color: #0f172a;
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.25;
+    word-break: normal;
+}
+.decision-panel {
+    padding: 1.15rem 1.25rem;
+    border-radius: 22px;
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    color: #064e3b;
+    margin: 0.85rem 0 0.85rem 0;
+}
+.decision-panel h3 {
+    color: #064e3b;
+    margin-top: 0;
+    margin-bottom: 0.35rem;
+}
+.decision-panel p {
+    color: #065f46;
+    font-size: 0.96rem;
+}
+.decision-panel.warn {
+    background: #fffbeb;
+    border-color: #fbbf24;
+    color: #78350f;
+}
+.decision-panel.warn h3, .decision-panel.warn p { color: #78350f; }
+.decision-panel.bad {
+    background: #fef2f2;
+    border-color: #fca5a5;
+    color: #7f1d1d;
+}
+.decision-panel.bad h3, .decision-panel.bad p { color: #7f1d1d; }
+.expert-card {
+    padding: 1rem;
+    border-radius: 20px;
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 7px rgba(15,23,42,0.08);
+    min-height: 280px;
+}
+.expert-card h4 { color: #0f172a; margin-top: 0; }
+.expert-card h2 { color: #1d4ed8; margin: 0.25rem 0; }
+.expert-card p { color: #334155; font-size: 0.9rem; }
+.expert-card .status { color: #047857; font-weight: 800; }
+.approval-step {
+    padding: 0.9rem 0.95rem;
+    border-left: 5px solid #2563eb;
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #dbeafe;
+    min-height: 105px;
+    box-shadow: 0 1px 5px rgba(15,23,42,0.06);
+}
+.approval-step strong { color: #0f172a; }
+.approval-step span { color: #475569; font-size: 0.86rem; }
+.board-summary {
+    padding: 1.05rem 1.15rem;
+    border-radius: 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 0.8rem;
+}
+.board-summary h4 { margin-top: 0; color: #0f172a; }
+.board-summary p { color: #334155; margin: 0.35rem 0; }
+.landing-preview {
+    padding: 1.15rem 1.25rem;
+    border-radius: 22px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(15,23,42,0.06);
+}
+.landing-preview h3 { color: #0f172a; margin-bottom: 0.3rem; }
+.landing-preview .sub { color: #475569; font-size: 1rem; margin-bottom: 0.85rem; }
+.landing-preview .cta {
+    display: inline-block;
+    padding: 0.55rem 0.9rem;
+    border-radius: 999px;
+    background: #2563eb;
+    color: white;
+    font-weight: 800;
+    margin: 0.4rem 0 0.8rem 0;
+}
+.landing-preview li { color: #334155; }
+.export-card {
+    padding: 0.85rem;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
@@ -381,6 +494,7 @@ if not run:
 
     st.markdown('<div class="dark-card"><h3>Best demo setup</h3><p>Use Campaign mode, University students, Future Strategist Pathway, LinkedIn, Conversion, aggregated data, external-facing output, and human approval confirmed. Upload the sample CSV, then run the command.</p></div>', unsafe_allow_html=True)
     st.subheader("Command centre flow")
+    st.info("This live version is working online. Run the command centre to generate the scenario battle, recommendation, approval gate, board brief and export package.")
     st.dataframe(pd.DataFrame([
         {"Stage": "Input", "What happens": "Role, audience, campaign, channel, priority and governance settings"},
         {"Stage": "Scenario Battle", "What happens": "All campaign playbooks are scored and compared"},
@@ -404,39 +518,95 @@ else:
 
     st.subheader("Recommended strategy")
     d1, d2, d3, d4 = st.columns(4)
-    d1.metric("Recommended campaign", selected_campaign)
-    d2.metric("Triangulation score", f"{verdict['score']}/100")
-    d3.metric("Verdict", verdict["verdict"])
-    d4.metric("Control focus", verdict["weakest"])
+    with d1:
+        st.markdown(f'<div class="metric-card"><div class="label">Recommended campaign</div><div class="value">{selected_campaign}</div></div>', unsafe_allow_html=True)
+    with d2:
+        st.markdown(f'<div class="metric-card"><div class="label">Triangulation score</div><div class="value">{verdict["score"]}/100</div></div>', unsafe_allow_html=True)
+    with d3:
+        st.markdown(f'<div class="metric-card"><div class="label">Release verdict</div><div class="value">{verdict["verdict"]}</div></div>', unsafe_allow_html=True)
+    with d4:
+        st.markdown(f'<div class="metric-card"><div class="label">Control focus</div><div class="value">{verdict["weakest"]}</div></div>', unsafe_allow_html=True)
 
-    st.markdown(f'<div class="{verdict["klass"]}"><h3>{verdict["verdict"]}</h3><p>{verdict["decision"]}</p><p><strong>Why this recommendation:</strong> {CAM[selected_campaign]["why_next"]}</p></div>', unsafe_allow_html=True)
-    st.caption(f"Operational signal: {signal['summary']}")
+    decision_class = "decision-panel"
+    if verdict["klass"] == "warn-box":
+        decision_class += " warn"
+    elif verdict["klass"] == "bad-box":
+        decision_class += " bad"
+    st.markdown(
+        f'<div class="{decision_class}"><h3>{verdict["verdict"]}</h3>'
+        f'<p><strong>Decision:</strong> {verdict["decision"]}</p>'
+        f'<p><strong>Why this recommendation:</strong> {CAM[selected_campaign]["why_next"]}</p>'
+        f'<p><strong>Operational signal:</strong> {signal["summary"]}</p></div>',
+        unsafe_allow_html=True
+    )
 
     st.subheader("Scenario Battle")
-    st.dataframe(scenario_df, use_container_width=True, hide_index=True)
+    scenario_display = scenario_df.copy()
+    if "Why it matters" in scenario_display.columns:
+        scenario_display["Main reason"] = scenario_display["Why it matters"]
+        scenario_display = scenario_display[["Scenario", "Score", "Verdict", "Best fit", "Risk / Weakest layer", "Main reason"]]
+    st.dataframe(
+        scenario_display,
+        use_container_width=True,
+        hide_index=True,
+        column_config={
+            "Scenario": st.column_config.TextColumn("Scenario", width="medium"),
+            "Score": st.column_config.NumberColumn("Score", width="small"),
+            "Verdict": st.column_config.TextColumn("Verdict", width="medium"),
+            "Best fit": st.column_config.TextColumn("Best fit", width="small"),
+            "Risk / Weakest layer": st.column_config.TextColumn("Control focus", width="medium"),
+            "Main reason": st.column_config.TextColumn("Main reason", width="large"),
+        }
+    )
 
     st.subheader("Hidden expert checks")
     cols = st.columns(4)
     for i, (_, r) in enumerate(score_df.iterrows()):
         with cols[i]:
-            st.markdown(f'<div class="card"><h4>{r["Layer"]}</h4><h2>{r["Score"]}/25</h2><p><strong>{r["Status"]}</strong></p><p class="small-muted">{r["Rationale"]}</p><p><em>{r["Check"]}</em></p></div>', unsafe_allow_html=True)
+            st.markdown(
+                f'<div class="expert-card"><h4>{r["Layer"]}</h4>'
+                f'<h2>{r["Score"]}/25</h2>'
+                f'<p class="status">{r["Status"]}</p>'
+                f'<p>{r["Rationale"]}</p>'
+                f'<p><em>{r["Check"]}</em></p></div>',
+                unsafe_allow_html=True
+            )
 
     st.subheader("Human approval gate")
     gate_cols = st.columns(4)
     for i, step in enumerate(KB["approval_gate"]):
         with gate_cols[i]:
-            if i == 0:
-                st.markdown(f'<div class="step"><strong>{i+1}. {step}</strong><br><span class="small-muted">AI output only</span></div>', unsafe_allow_html=True)
-            elif i < 3:
-                st.markdown(f'<div class="step"><strong>{i+1}. {step}</strong><br><span class="small-muted">Reviewer control</span></div>', unsafe_allow_html=True)
-            else:
-                st.markdown(f'<div class="step"><strong>{i+1}. {step}</strong><br><span class="small-muted">Release decision</span></div>', unsafe_allow_html=True)
+            sub = "AI output only" if i == 0 else ("Reviewer control" if i < 3 else "Release decision")
+            st.markdown(
+                f'<div class="approval-step"><strong>{i+1}. {step}</strong><br><span>{sub}</span></div>',
+                unsafe_allow_html=True
+            )
 
     st.subheader("Board-ready brief")
+    st.markdown(
+        f'<div class="board-summary"><h4>Executive board summary</h4>'
+        f'<p><strong>Decision:</strong> {verdict["verdict"]} for <strong>{selected_campaign}</strong>.</p>'
+        f'<p><strong>Why now:</strong> {brief["Impact"]}</p>'
+        f'<p><strong>Primary action:</strong> {brief["CTA"]}</p>'
+        f'<p><strong>Risk to control:</strong> {brief["Risk to control"]}</p>'
+        f'<p><strong>Required control:</strong> Human review, claims check, privacy check and approval before release.</p></div>',
+        unsafe_allow_html=True
+    )
+
     left, right = st.columns([1,1])
     with left:
         st.markdown("#### Decision brief")
-        st.dataframe(pd.DataFrame([{"Field": k, "Value": v} for k, v in brief.items()]), use_container_width=True, hide_index=True)
+        brief_display = pd.DataFrame([
+            {"Field": "Audience", "Value": brief["Audience"]},
+            {"Field": "Recommended campaign", "Value": brief["Recommended campaign"]},
+            {"Field": "Strategic priority", "Value": brief["Strategic priority"]},
+            {"Field": "Offer", "Value": brief["Offer"]},
+            {"Field": "CTA", "Value": brief["CTA"]},
+            {"Field": "Metric", "Value": brief["Metric"]},
+            {"Field": "Journey", "Value": brief["Journey"]},
+            {"Field": "Risk to control", "Value": brief["Risk to control"]},
+        ])
+        st.dataframe(brief_display, use_container_width=True, hide_index=True)
         st.markdown("#### 4-week action plan")
         st.dataframe(cal_df, use_container_width=True, hide_index=True)
     with right:
@@ -445,8 +615,16 @@ else:
         st.markdown("#### Email draft")
         st.text_area("Email", email, height=230)
 
-    st.markdown("#### Landing page copy")
-    st.json(landing)
+    st.markdown("#### Landing page preview")
+    proof_points = "".join([f"<li>{p}</li>" for p in landing.get("Proof points", [])])
+    st.markdown(
+        f'<div class="landing-preview"><h3>{landing.get("Headline", "")}</h3>'
+        f'<div class="sub">{landing.get("Subheadline", "")}</div>'
+        f'<div class="cta">{landing.get("Primary CTA", "")}</div>'
+        f'<p><strong>Trust message:</strong> {landing.get("Trust message", "")}</p>'
+        f'<ul>{proof_points}</ul></div>',
+        unsafe_allow_html=True
+    )
 
     st.subheader("Board KPI dashboard")
     st.dataframe(metric_df, use_container_width=True, hide_index=True)
@@ -460,6 +638,7 @@ else:
             st.dataframe(uploaded_df.head(20), use_container_width=True)
 
     st.subheader("Export centre")
+    st.caption("Use the board brief for presentation, the CSV files for analysis, and the JSON package for future system integration.")
     e1, e2, e3, e4 = st.columns(4)
     with e1:
         st.download_button("One-page board brief", board_md, "strategicreach_v2_board_brief.md", "text/markdown", use_container_width=True)
